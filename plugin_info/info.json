@@ -14,8 +14,8 @@
 	"require": "4.2",
 	"category": "automation protocol",
 	"hasOwnDeamon": true,
-	"changelog": "https://doc.jeedom.com/#language#/plugins/automation protocol/ipx800v4/changelog",
-	"documentation": "https://doc.jeedom.com/#language#/plugins/automation protocol/ipx800v4/",
+	"changelog": "https://doc.jeedom.com/plugins/automation protocol/ipx800v4/#language#/changelog",
+	"documentation": "https://doc.jeedom.com/plugins/automation protocol/ipx800v4/#language#/",
 	"language": [
 		"de_DE",
 		"en_US",
@@ -33,6 +33,6 @@
 		"mobile",
 		"v4"
 	],
-	"changelog_beta": "https://doc.jeedom.com/#language#/plugins/automation protocol/ipx800v4/beta/changelog",
-	"documentation_beta": "https://doc.jeedom.com/#language#/plugins/automation protocol/ipx800v4/beta"
+	"changelog_beta": "https://doc.jeedom.com/plugins/automation protocol/ipx800v4/beta/#language#/changelog",
+	"documentation_beta": "https://doc.jeedom.com/plugins/automation protocol/ipx800v4/beta/#language#/"
 }
